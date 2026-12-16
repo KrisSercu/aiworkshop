@@ -14,7 +14,7 @@
     },
     {
       "type": "propath",
-      "path": "${DLC}\/"
+      "path": "${DLC}"
     },
     {
       "type": "propath",
